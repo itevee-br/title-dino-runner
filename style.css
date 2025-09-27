@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    background: #0a0a0a; /* quase preto */
+    font-family: monospace;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;  /* centraliza horizontalmente */
+    justify-content: center; /* centraliza verticalmente */
+    height: 100vh; /* ocupa toda a altura da tela */
+    text-align: center;
+}
+
+h1, h2 {
+    margin: 5px;
+}
+
+.img-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#msgImage {
+    border: 2px solid white; /* leve borda */
+    display: block;
+}
+
+#msgImage:hover {
+    display: none;
+}
